@@ -1,0 +1,402 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Định giá biển số xe | Bien24h</title>
+    <meta name="description" content="Công cụ định giá biển số xe miễn phí của Biển 24h. Ước lượng giá trị tham khảo biển số theo định dạng, đầu số và xu hướng thị trường.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style/all.css" rel="stylesheet">
+    <link href="style/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="topbar topbar--glow">
+        <div class="container">
+            <div class="topbar-inner">
+                <div class="topbar-contacts">
+                    <a href="tel:0586888888">
+                        <img src="images/menu/header-phone.svg" alt="">
+                        0586.888.888
+                    </a>
+                    <a href="mailto:lienhe@bien24h.vn">
+                        <img src="images/menu/header-mail.svg" alt="">
+                        lienhe@bien24h.vn
+                    </a>
+                </div>
+                <a class="topbar-cart" href="gio-hang.html">
+                    <img src="images/menu/cart.svg" alt="">
+                    Giỏ hàng (2)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header navbar navbar-expand-lg">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="images/logo.png" alt="Bien24h">
+            </a>
+            <div class="site-header__mobile-actions">
+                <a class="site-header__cart" href="gio-hang.html" aria-label="Giỏ hàng">
+                    <img src="images/menu/cart.svg" alt="">
+                    <span class="site-header__cart-count">2</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-nav-toggle aria-controls="siteHeaderNav"
+                    aria-expanded="false" aria-label="Mở menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="siteHeaderNav">
+                <ul class="nav-menu">
+                    <li>
+                        <a href="#">Giới thiệu <img src="images/icons/chevron-down.svg" alt=""></a>
+                        <div class="sub-menu">
+                            <ul>
+                                <li><a href="gioi-thieu.html">Về Bien24h</a></li>
+                                <li><a href="chuyen-gia.html">Chuyên gia</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="bien-so-dep.html">Biển số đẹp <img src="images/icons/chevron-down.svg" alt=""></a>
+                        <div class="mega-menu">
+                            <div class="menu-col">
+                                <h4><img class="icon-plate" src="images/menu/icon-plate.svg" alt=""> Biển số theo xe</h4>
+                                <ul>
+                                    <li><a href="bien-so-dep.html">Biển số xe máy</a></li>
+                                    <li><a href="bien-so-dep.html">Biển số xe ô tô</a></li>
+                                </ul>
+                            </div>
+                            <span class="sep" aria-hidden="true"></span>
+                            <div class="menu-col menu-col-wide">
+                                <h4><img src="images/menu/tinh-thanh.svg" alt=""> Biển số theo tỉnh thành</h4>
+                                <div class="cols">
+                                    <ul>
+                                        <li><a href="bien-so-dep.html">Hà Nội</a></li>
+                                        <li><a href="bien-so-dep.html">Thành phố Hồ Chí Minh</a></li>
+                                        <li><a href="bien-so-dep.html">Hải Phòng</a></li>
+                                    </ul>
+                                    <ul>
+                                        <li><a href="bien-so-dep.html">Hưng Yên</a></li>
+                                        <li><a href="bien-so-dep.html">Đà Nẵng</a></li>
+                                        <li><a href="bien-so-dep.html">Lào Cai</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <span class="sep" aria-hidden="true"></span>
+                            <div class="menu-col menu-col-wide">
+                                <h4><img src="images/menu/icon-vip.svg" alt=""> Biển số VIP</h4>
+                                <div class="cols">
+                                    <ul>
+                                        <li><a href="bien-so-dep.html">Biển số tam hoa</a></li>
+                                        <li><a href="bien-so-dep.html">Biển số tứ quý</a></li>
+                                    </ul>
+                                    <ul>
+                                        <li><a href="bien-so-dep.html">Biển số ngũ quý</a></li>
+                                        <li><a href="bien-so-dep.html">Biển số lộc phát</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#">Công cụ <img src="images/icons/chevron-down.svg" alt=""></a>
+                        <div class="sub-menu">
+                            <ul>
+                                <li><a href="dich-bien-so.html">Dịch biển số xe</a></li>
+                                <li><a href="dinh-gia-bien-so.html">Định giá biển số xe</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="tin-tuc.html">Cẩm nang</a>
+                    </li>
+                    <li>
+                        <a href="lien-he.html">Liên hệ</a>
+                    </li>
+                </ul>
+                <form class="header-search form-bien" action="#" role="search">
+                    <div class="input-group input-group-bien">
+                        <input type="search" class="form-control" placeholder="Nhập biển số cần tìm..."
+                            aria-label="Nhập biển số cần tìm">
+                        <button type="submit" class="input-group-text">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21.1658 21.1658L15.5294 15.5293" stroke="url(#paint0_linear_search)"
+                                    stroke-width="1.41176" stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M10.6202 17.7111C14.5364 17.7111 17.7111 14.5364 17.7111 10.6202C17.7111 6.70401 14.5364 3.5293 10.6202 3.5293C6.70401 3.5293 3.5293 6.70401 3.5293 10.6202C3.5293 14.5364 6.70401 17.7111 10.6202 17.7111Z"
+                                    stroke="url(#paint1_linear_search)" stroke-width="1.41176" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <defs>
+                                    <linearGradient id="paint0_linear_search" x1="15.5293" y1="15.5293" x2="21.3657"
+                                        y2="15.7605" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0.00270832" stop-color="#FFC67E" />
+                                        <stop offset="0.956566" stop-color="#FFDFC2" />
+                                    </linearGradient>
+                                    <linearGradient id="paint1_linear_search" x1="3.5293" y1="3.5293" x2="18.214"
+                                        y2="4.11094" gradientUnits="userSpaceOnUse">
+                                        <stop offset="0.00270832" stop-color="#FFC67E" />
+                                        <stop offset="0.956566" stop-color="#FFDFC2" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="site-header__overlay" data-nav-overlay aria-hidden="true"></div>
+    </header>
+
+
+    <main class="catalog plate-tool-page plate-tool-page--value">
+        <div class="container">
+            <nav class="catalog__breadcrumb" aria-label="Breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Định giá biển số</li>
+                </ol>
+            </nav>
+
+            <h1 class="plate-tool-page__title">Định giá biển số xe</h1>
+
+            <div class="plate-tool-panel">
+                <div class="plate-tool-panel__bg" aria-hidden="true">
+                    <img src="images/plate-tool/panel-bg.png" alt="">
+                </div>
+                <div class="plate-tool-panel__inner">
+                    <p class="plate-tool-panel__label">Công cụ định giá biển số xe</p>
+
+                    <form class="plate-tool-form form-bien" action="#" method="get">
+                        <div class="input-group input-group-lg input-group-bien input-group-bien--search plate-tool-form__input">
+                            <input type="text" class="form-control" name="plate" value="29A12345"
+                                placeholder="Nhập biển số cần định giá" aria-label="Nhập biển số cần định giá">
+                            <button class="btn btn-gold btn-gold--search plate-tool-form__btn" type="submit">Định giá</button>
+                        </div>
+                    </form>
+
+                    <div class="plate-value-result" id="plateValueResult">
+                        <p class="plate-value-result__label">Biển 29A12345 được định giá</p>
+                        <p class="plate-value-result__price">2.920.000 ₫</p>
+                        <div class="plate-value-result__callout">
+                            <div class="plate-value-result__callout-bg" aria-hidden="true">
+                                <img src="images/plate-tool/callout-bg.png" alt="">
+                            </div>
+                            <p><strong>Lưu ý:</strong> Kết quả từ công cụ định giá biển số chỉ dùng để <span class="is-highlight">THAM KHẢO</span>.</p>
+                        </div>
+                        <p class="plate-value-result__link">Muốn biết ý nghĩa biển 29A12345? <a href="dich-bien-so.html">Dịch biển với 1 Click</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="driver" aria-hidden="true"></div>
+        </div>
+    </main>
+
+    <div class="catalog-seo plate-tool-intro">
+        <div class="container">
+            <h2 class="catalog-seo__title">Giới thiệu công cụ định giá biển số xe</h2>
+            <div class="catalog-seo__content">
+                <div class="catalog-seo__text" id="plateValueSeoText" data-collapsed-height="154">
+                    <p>Công cụ định giá biển số xe của Biển 24h giúp bạn ước lượng giá trị tham khảo của một biển số dựa trên nhiều yếu tố: định dạng dãy số (tam hoa, tứ quý, số tiến, lộc phát…), đầu số tỉnh thành, độ hiếm và xu hướng thị trường hiện tại.</p>
+                    <p>Chỉ cần nhập biển số đầy đủ, hệ thống sẽ phân tích và đưa ra mức giá tham khảo cùng các yếu tố cấu thành. Đây là điểm khởi đầu hữu ích trước khi bạn quyết định mua, bán hoặc ký gửi một biển số.</p>
+                    <h3 class="plate-tool-intro__sub">Các yếu tố ảnh hưởng đến giá biển số</h3>
+                    <p>Giá trị một biển số phụ thuộc vào: mức độ đẹp và dễ nhớ của dãy số, ý nghĩa phong thủy, độ khan hiếm trên thị trường, đầu số của tỉnh thành phổ biến và nhu cầu thực tế tại thời điểm giao dịch.</p>
+                </div>
+                <button class="catalog-seo__more" type="button" aria-expanded="false" aria-controls="plateValueSeoText">
+                    <span class="catalog-seo__more-text">Xem thêm</span>
+                    <img src="images/catalog/icon-chevron-down-gold.svg" alt="">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="catalog-faq">
+        <div class="container catalog-faq__inner">
+            <h2 class="catalog-faq__title">Câu hỏi thường gặp</h2>
+            <div class="accordion accordion-flush catalog-faq__accordion" id="plateValueFaq">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#plateValueFaq1" aria-expanded="true" aria-controls="plateValueFaq1">
+                            <span class="faq-item__question">Biển số tam hoa có hợp pháp để mua bán không?</span>
+                            <span class="faq-item__toggle" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>
+                        </button>
+                    </h3>
+                    <div id="plateValueFaq1" class="accordion-collapse collapse show" data-bs-parent="#plateValueFaq">
+                        <div class="accordion-body">
+                            <p>Việc sở hữu và chuyển nhượng biển số được thực hiện thông qua thủ tục định danh và sang
+                                tên
+                                đúng quy định pháp luật. Biển 24h hỗ trợ trọn bộ hồ sơ, công chứng hợp đồng để đảm bảo
+                                giao
+                                dịch minh bạch và hợp lệ.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#plateValueFaq2" aria-expanded="false" aria-controls="plateValueFaq2">
+                            <span class="faq-item__question">Thời gian nhận biển mất bao lâu?</span>
+                            <span class="faq-item__toggle" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>
+                        </button>
+                    </h3>
+                    <div id="plateValueFaq2" class="accordion-collapse collapse" data-bs-parent="#plateValueFaq">
+                        <div class="accordion-body">
+                            <p>Thời gian bàn giao được cam kết rõ ràng: khách hàng cá nhân tối đa 7 ngày, doanh nghiệp
+                                tối
+                                đa 10 ngày, đúng tiến độ và đúng quy định pháp luật.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#plateValueFaq3" aria-expanded="false" aria-controls="plateValueFaq3">
+                            <span class="faq-item__question">Tôi cần đặt cọc bao nhiêu?</span>
+                            <span class="faq-item__toggle" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>
+                        </button>
+                    </h3>
+                    <div id="plateValueFaq3" class="accordion-collapse collapse" data-bs-parent="#plateValueFaq">
+                        <div class="accordion-body">
+                            <p>Khách hàng thanh toán trước 30% – 50% giá trị hợp đồng khi đặt cọc. Phần còn lại được
+                                thanh
+                                toán khi hoàn tất thủ tục bàn giao biển số.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#plateValueFaq4" aria-expanded="false" aria-controls="plateValueFaq4">
+                            <span class="faq-item__question">Biển 24h hỗ trợ định danh gắn xe cũ không?</span>
+                            <span class="faq-item__toggle" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>
+                        </button>
+                    </h3>
+                    <div id="plateValueFaq4" class="accordion-collapse collapse" data-bs-parent="#plateValueFaq">
+                        <div class="accordion-body">
+                            <p>Có. Bien24h hỗ trợ cả gắn xe mới (miễn phí sau cọc) và gắn xe cũ (làm thủ tục hợp thức
+                                hóa,
+                                sau đó tiến hành định danh theo phương án đã thống nhất).</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#plateValueFaq5" aria-expanded="false" aria-controls="plateValueFaq5">
+                            <span class="faq-item__question">Giá biển tam hoa được tính dựa trên yếu tố nào?</span>
+                            <span class="faq-item__toggle" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>
+                        </button>
+                    </h3>
+                    <div id="plateValueFaq5" class="accordion-collapse collapse" data-bs-parent="#plateValueFaq">
+                        <div class="accordion-body">
+                            <p>Giá biển tam hoa phụ thuộc vào loại xe, tỉnh/thành, số nút, độ hiếm của dãy số và nhu cầu
+                                thị
+                                trường. Mỗi biển trên kho đều hiển thị mức giá tham khảo minh bạch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 site-footer__top">
+                <div class="col-lg-4">
+                    <a class="site-footer__logo d-inline-block" href="index.html">
+                        <img src="images/footer/logo.png" alt="Bien24h">
+                    </a>
+                    <div class="site-footer__contact">
+                        <p class="site-footer__contact-item"><img src="images/icons/dot.svg" alt="">CS1: Số 20, LK4,
+                            Nguyễn Tuân, Thanh Xuân, Hà Nội</p>
+                        <p class="site-footer__contact-item"><img src="images/icons/dot.svg" alt="">813 Hưng Phú, P9,
+                            Q8, TP Hồ Chí Minh</p>
+                        <p class="site-footer__contact-item"><img src="images/icons/dot.svg" alt="">88 Bắc Sơn, Chúc
+                            Sơn, Chương Mỹ, Hà Nội</p>
+                        <p class="site-footer__contact-item"><img src="images/icons/phone-gold.svg"
+                                alt="">+08.24.24.24.24
+                        </p>
+                        <p class="site-footer__contact-item"><img src="images/icons/mail.svg" alt="">lienhe@bien24h.vn
+                        </p>
+                    </div>
+                    <div class="site-footer__social">
+                        <a href="#"><img src="images/footer/social-fb.svg" alt="Facebook"></a>
+                        <a href="#"><img src="images/footer/social-tiktok.svg" alt="TikTok"></a>
+                        <a href="#"><img src="images/footer/social-insta.svg" alt="Instagram"></a>
+                        <a href="#"><img src="images/footer/Zalo-icon.svg" alt="Zalo"></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h4 class="site-footer__col-title">Về Bien24h</h4>
+                    <div class="site-footer__col-line"></div>
+                    <nav class="site-footer__links">
+                        <a href="#">Giới thiệu</a>
+                        <a href="chuyen-gia.html">Chuyên gia</a>
+                        <a href="#">Tuyển dụng</a>
+                        <a href="lien-he.html">Liên hệ</a>
+                    </nav>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h4 class="site-footer__col-title">Dịch vụ</h4>
+                    <div class="site-footer__col-line"></div>
+                    <nav class="site-footer__links">
+                        <a href="bien-so-dep.html">Biển số đẹp</a>
+                        <a href="dich-bien-so.html">Dịch biển số xe</a>
+                        <a href="dinh-gia-bien-so.html">Định giá biển số xe</a>
+                        <a href="#">Thủ tục pháp lý</a>
+                    </nav>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="site-footer__col-title">Biển số theo tỉnh thành</h4>
+                    <div class="site-footer__col-line"></div>
+                    <nav class="site-footer__links">
+                        <a href="bien-so-dep.html">Biển số xe máy</a>
+                        <a href="bien-so-dep.html">Biển số ô tô</a>
+                        <a href="bien-so-dep.html">Biển số Hà Nội</a>
+                        <a href="bien-so-dep.html">Biển số Tp.HCM</a>
+                        <a href="bien-so-dep.html">Biển số Hải Phòng</a>
+                    </nav>
+                    <div class="site-footer__badges">
+                        <img src="images/footer/badge-bct.png" alt="Đã đăng ký Bộ Công Thương">
+                        <img src="images/footer/badge-dmca.png" alt="DMCA Protected">
+                    </div>
+                </div>
+            </div>
+            <div class="site-footer__divider"></div>
+            <div class="row site-footer__bottom">
+                <div class="col-md-auto">
+                    <p class="mb-md-0">© 2026 Bản quyền thuộc về Bien24h.vn</p>
+                </div>
+                <div class="col-md-auto ms-md-auto">
+                    <p class="mb-0">Giấy ĐKKD số 0110532180 do Sở KH&amp;ĐT cấp ngày 15/08/2023</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="call-to-action">
+        <a href="#" class="call-to-action-icon call-to-action__item--backtop" aria-label="Lên đầu trang">
+            <img src="images/icons/back-to-top.svg" alt="">
+        </a>
+        
+        <a href="#" aria-label="Zalo">
+            <img src="images/icons/zalo.svg" alt="">
+        </a>
+        <a href="tel:0586888888" aria-label="Gọi điện">
+            <img src="images/icons/phone-copy.svg" alt="">
+        </a>
+        <a href="#" aria-label="Messenger">
+            <img src="images/icons/mess.svg" alt="">
+        </a>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+

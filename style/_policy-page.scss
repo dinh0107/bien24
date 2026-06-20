@@ -1,0 +1,226 @@
+.policy-page {
+    padding: 8px 0 64px;
+    background: linear-gradient(180deg, #191919 0%, $dark-bg 32.455%);
+
+    .catalog__breadcrumb {
+        margin-bottom: 32px;
+    }
+}
+
+.policy-page__title {
+    margin: 0 auto 32px;
+    text-align: center;
+    @include Bold();
+    font-size: 36px;
+    line-height: 44px;
+    background: $gold-text;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.policy-layout {
+    --bs-gutter-x: 30px;
+    align-items: stretch;
+}
+
+.policy-toc-wrap {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.policy-body {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    &__section {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    h2 {
+        margin: 0;
+        @include SemiBold();
+        font-size: 24px;
+        line-height: 1.2;
+        color: #fff;
+    }
+
+    h3 {
+        margin: 0;
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 31px;
+        color: #fff;
+    }
+
+    p {
+        margin: 0;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.95);
+        text-align: justify;
+    }
+
+    ul {
+        margin: 0;
+        padding-left: 24px;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.95);
+        text-align: justify;
+
+        ul {
+            margin-top: 0;
+            padding-left: 24px;
+        }
+    }
+
+    &__note {
+        strong {
+            @include SemiBold();
+            letter-spacing: 0.5px;
+        }
+    }
+
+    &__thanks {
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 31px;
+        color: #fff;
+    }
+}
+
+.policy-page .article-toc#toctoc {
+    position: relative;
+    max-width: 307px;
+    margin-left: auto;
+    padding: 16px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    background: rgba(98, 98, 98, 0.14);
+    backdrop-filter: blur(8px);
+    box-shadow:
+        0 4px 4px rgba(0, 0, 0, 0.25),
+        inset -1px -1px 5.8px rgba(139, 139, 139, 0.23);
+    overflow: visible;
+    isolation: isolate;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        z-index: 0;
+        background:
+            radial-gradient(ellipse 220px 160px at 13% 94%, rgba(255, 181, 62, 0.18) 0%, rgba(255, 210, 62, 0) 72%),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.06) 100%);
+    }
+
+    #toctoc-head,
+    #toctoc-body {
+        position: relative;
+        z-index: 1;
+    }
+
+    #toctoc-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 16px;
+        background: transparent !important;
+        color: $gold-primary !important;
+        @include SemiBold();
+        font-size: 18px;
+        line-height: 1;
+
+        a {
+            display: none !important;
+        }
+
+        .toctoc-head__icon {
+            font-size: 18px;
+            line-height: 1;
+        }
+    }
+
+    #toctoc-body {
+        background: transparent !important;
+        border: 0 !important;
+    }
+
+    .toctoc-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .toctoc-item {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .toctoc-sublist {
+        list-style: none;
+        margin: 0;
+        padding: 8px 0 8px 24px;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    a {
+        display: block;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: #fff !important;
+        text-decoration: none;
+        text-align: justify;
+
+        &:hover,
+        &.is-active {
+            color: $gold-primary !important;
+        }
+    }
+}
+
+@include maxWidth(991px) {
+    .policy-toc-wrap {
+        position: static;
+    }
+
+    .policy-page .article-toc {
+        margin-bottom: 32px;
+        max-width: none;
+    }
+}
+
+@include maxWidth(575px) {
+    .policy-page__title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+}

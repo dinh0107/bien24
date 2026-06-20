@@ -1,0 +1,106 @@
+.search-page {
+    .catalog__title {
+        margin-bottom: 32px;
+    }
+}
+
+.search-empty {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 64px;
+    padding: 48px 48px 32px;
+    border: 0.5px solid $border-muted;
+    border-radius: 23px;
+    background: $dark-card;
+    backdrop-filter: blur(8px);
+    overflow: hidden;
+    text-align: center;
+
+    &::before,
+    &::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        width: 100%;
+        max-width: 1590px;
+        height: 640px;
+        transform: translateX(-50%) scaleY(-1) rotate(180deg);
+        background: url(../images/contact-page/card-bg.jpg) center bottom / cover no-repeat;
+        mix-blend-mode: lighten;
+        pointer-events: none;
+    }
+
+    &::before {
+        top: -28px;
+        opacity: 0.1;
+    }
+
+    &::after {
+        bottom: -28px;
+        opacity: 0.2;
+    }
+
+    > * {
+        position: relative;
+        z-index: 1;
+    }
+
+    &__title {
+        margin: 0;
+        max-width: 900px;
+        @include Bold();
+        font-size: 18px;
+        line-height: 24px;
+        text-transform: uppercase;
+        color: $gold-primary;
+    }
+
+    &__desc {
+        margin: 0;
+        @include Regular();
+        font-size: 14px;
+        line-height: 1.6;
+        color: #fff;
+    }
+
+    &__btn {
+        margin-top: 8px;
+        padding: 12px 30px;
+        @include Bold();
+        font-size: 16px;
+        line-height: 24px;
+        color: #1a1208;
+        text-decoration: none;
+    }
+}
+
+.search-similar {
+    margin-bottom: 32px;
+
+    &__title {
+        margin: 0 0 32px;
+        text-align: center;
+        @include Bold();
+        font-size: 36px;
+        line-height: 44px;
+        color: $gold-primary;
+    }
+}
+
+.search-page .catalog__result {
+    margin-bottom: 16px;
+}
+
+@include maxWidth(575px) {
+    .search-empty {
+        padding: 32px 20px 24px;
+    }
+
+    .search-similar__title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+}

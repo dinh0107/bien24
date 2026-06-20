@@ -1,0 +1,404 @@
+$gold-primary: #e4be74;
+
+.expert-page {
+    background: $dark-bg;
+}
+
+.box-content {
+    .driver {
+        margin: 64px 0;
+    }
+}
+
+.expert-hero {
+    position: relative;
+    padding: 32px 0 64px;
+    background: linear-gradient(180deg, #000 0%, #130f0c 32.455%);
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: url(../images/expert-page/Tuan-SIM-bg.jpg) center / cover no-repeat;
+        opacity: .5;
+        mix-blend-mode: exclusion;
+        pointer-events: none;
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .catalog__breadcrumb {
+        margin-bottom: 32px;
+    }
+
+    &__photo {
+        position: relative;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-radius: 20px;
+        overflow: hidden;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 582px;
+            object-fit: cover;
+            object-position: top center;
+        }
+    }
+
+    &__photo-cap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 8px 24px;
+        text-align: center;
+        background:
+            linear-gradient(90deg, rgba(207, 167, 120, 0) 0%, rgba(207, 167, 121, 0.2) 50.22%, rgba(207, 167, 120, 0) 100%),
+            linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000 48.08%, rgba(0, 0, 0, 0) 100%);
+
+        strong {
+            display: block;
+            @include Bold();
+            font-size: 24px;
+            line-height: 32px;
+            color: #eef3f1;
+        }
+
+        span {
+            @include Regular();
+            font-size: 13px;
+            line-height: 20.8px;
+            color: $gold-primary;
+        }
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    &__head {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    &__label {
+        margin: 0;
+        @include Bold();
+        font-size: 20px;
+        line-height: 44px;
+        color: #fff;
+    }
+
+    &__name {
+        margin: 0;
+        @include Bold();
+        font-size: clamp(40px, 6vw, 64px);
+        line-height: 1.125;
+        text-transform: uppercase;
+        color: $gold-primary;
+    }
+
+    &__badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 6px 16px 4px;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-radius: 30px;
+        background: rgba(232, 179, 73, 0.12);
+        @include Bold();
+        font-size: 16px;
+        line-height: 24px;
+        color: $gold-primary;
+        width: fit-content;
+    }
+
+    &__line {
+        height: 1px;
+        background: linear-gradient(90deg, #ffdba2 0%, rgba(255, 219, 162, 0) 100%);
+    }
+
+    &__bio {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        p {
+            margin: 0;
+            @include Regular();
+            font-size: 16px;
+            line-height: 1.6;
+            color: #fff;
+            text-align: justify;
+        }
+
+        strong {
+            @include Bold();
+            color: #fff;
+
+            &.gold {
+                color: $gold-primary;
+            }
+        }
+    }
+
+    &__stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 48px;
+    }
+
+    &__stat {
+        strong {
+            display: block;
+            @include Bold();
+            font-size: 32px;
+            line-height: 40px;
+            color: $gold-primary;
+        }
+
+        span {
+            @include Medium();
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0.15px;
+            color: #8a9591;
+        }
+    }
+}
+
+.expert-section {
+    padding: 64px 0;
+
+    &--gradient {
+        background: linear-gradient(180deg, #191919 0%, #1d1d1d 32.455%);
+    }
+
+    &--dark {
+        background: #171717;
+    }
+
+    &__head {
+        margin-bottom: 40px;
+        text-align: center;
+
+        &--left {
+            text-align: left;
+            margin-bottom: 32px;
+        }
+
+        .section-desc {
+            max-width: 734px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
+    &__line {
+        display: block;
+        width: 100%;
+        height: 1px;
+        margin: 64px 0;
+        object-fit: cover;
+    }
+
+    &__toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+        margin-bottom: 32px;
+
+        .section-title {
+            margin: 0;
+        }
+
+        .btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 30px;
+            border-radius: 8px;
+            @include Bold();
+            font-size: 16px;
+            line-height: 24px;
+            color: #1a1208;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+    }
+}
+
+@include maxWidth(991px) {
+    .expert-hero {
+        &__photo img {
+            height: 420px;
+        }
+
+        &__stats {
+            gap: 24px 32px;
+        }
+    }
+}
+
+.video-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+
+    &__thumb {
+        position: relative;
+        height: 280px;
+        margin-bottom: 10px;
+        border-radius: 16px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            border-radius: 12px;
+        }
+    }
+
+    &__play {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+
+        &::after {
+            content: '';
+            margin-left: 3px;
+            border-style: solid;
+            border-width: 8px 0 8px 14px;
+            border-color: transparent transparent transparent $gold-primary;
+        }
+    }
+
+    &__title {
+        margin: 0;
+        @include SemiBold();
+        font-size: 18px;
+        line-height: 26px;
+        color: #fff;
+    }
+}
+
+.driver-margin{
+    margin: 64px 0;
+}
+
+.social-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    padding: 20px 24px;
+    border: 1px solid $border-muted;
+    border-radius: 16px;
+    background: $dark-card;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s;
+
+    &:hover {
+        border: 1px solid #FFDBA2;
+        background: linear-gradient(180deg, #33322C 0%, #554D37 100%), #33322C;
+    }
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-radius: 16px;
+        background: rgba(0, 0, 0, 0.25);
+
+        img {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+        }
+    }
+
+    strong {
+        @include SemiBold();
+        font-size: 18px;
+        line-height: 1.2;
+        color: #eef3f1;
+    }
+
+    span {
+        @include Medium();
+        font-size: 16px;
+        line-height: 1.6;
+        color: #8a9591;
+    }
+}
+
+.expert-page {
+    .owl-press,
+    .owl-videos,
+    .owl-news {
+        margin-bottom: 0 !important;
+    }
+
+    .owl-carousel .owl-dots {
+        display: flex;
+        margin-top: 24px;
+        gap: 8px;
+
+        .owl-dot {
+            width: 16px;
+            height: 16px;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: url(../images/icons/diamond.svg) center / contain no-repeat;
+            opacity: 0.2;
+            transition: opacity 0.2s;
+
+            span {
+                display: none;
+            }
+
+            &.active,
+            &.active:focus {
+                opacity: 1;
+            }
+        }
+    }
+
+    .news-card {
+        display: flex;
+        flex-direction: column;
+        gap: 19.538px;
+
+        .news-card__thumb {
+            margin-bottom: 0;
+        }
+
+        .news-card__excerpt {
+            min-height: 52px;
+        }
+    }
+}

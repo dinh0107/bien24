@@ -1,0 +1,377 @@
+.about-page {
+    background: $dark-bg;
+}
+
+.about-hero {
+    position: relative;
+    padding: 32px 0 64px;
+    background: linear-gradient(180deg, #000 0%, #130f0c 32.455%);
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: url(../images/about-page/hero-bg.jpg) center / cover no-repeat;
+        opacity: 0.1;
+        mix-blend-mode: exclusion;
+        pointer-events: none;
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .catalog__breadcrumb {
+        margin-bottom: 32px;
+    }
+
+    &__intro {
+        max-width: 1255px;
+        margin: 0 auto 32px;
+        text-align: center;
+    }
+
+    &__title {
+        margin: 0 0 16px;
+        @include Bold();
+        font-size: 36px;
+        line-height: 44px;
+        color: $gold-primary;
+    }
+
+    &__desc {
+        margin: 0;
+        @include Medium();
+        font-size: 18px;
+        line-height: 26px;
+        color: #fff;
+    }
+
+    &__story-title {
+        margin: 0 0 32px;
+        @include Bold();
+        font-size: 32px;
+        line-height: 40px;
+        color: $gold-primary;
+    }
+
+    &__story-text {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        p {
+            margin: 0;
+            @include Regular();
+            font-size: 16px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.8);
+            text-align: justify;
+        }
+
+        strong {
+            @include Bold();
+            color: $gold-primary;
+        }
+    }
+
+    &__video {
+        display: block;
+        position: relative;
+        height: 395px;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-radius: 22px;
+        overflow: hidden;
+        box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.7);
+        text-decoration: none;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-card__play {
+            width: 48px;
+            height: 48px;
+        }
+    }
+}
+
+.about-mvm {
+    position: relative;
+    padding: 64px 0;
+    background: #1d1d1d;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0 0 auto;
+        height: 274px;
+        background: linear-gradient(90deg, #1a1b16 0%, #6b5c3d 100%);
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0 0 auto;
+        height: 280px;
+        background: url(../images/about-page/mvm-bg.jpg) center / cover no-repeat;
+        opacity: 0.15;
+        mix-blend-mode: darken;
+        pointer-events: none;
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    &__title {
+        margin: 0 auto 50px;
+        max-width: 420px;
+        text-align: center;
+        @include Bold();
+        font-size: 36px;
+        line-height: 44px;
+        color: $gold-primary;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 19px;
+    }
+}
+
+.mvm-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 244px;
+    padding: 30px 40px;
+    border: 1px solid $border-muted;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.85) 0%, rgba(36, 36, 36, 0.85) 100%);
+    backdrop-filter: blur(5.3px);
+    text-align: center;
+
+    &__icon {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 11px;
+        object-fit: contain;
+    }
+
+    &__title {
+        margin: 0 0 10px;
+        @include Bold();
+        font-size: 24px;
+        line-height: 1.3;
+        letter-spacing: 0.15px;
+        color: $gold-primary;
+    }
+
+    &__desc {
+        margin: 0;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: #d9d9d9;
+    }
+
+    &--values {
+        .mvm-card__values {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .mvm-card__values-col {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+        }
+
+        .mvm-card__value {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            @include Medium();
+            font-size: 16px;
+            line-height: 24px;
+            color: #d9d9d9;
+            white-space: nowrap;
+
+            img {
+                width: 24px;
+                height: 24px;
+                flex-shrink: 0;
+            }
+        }
+    }
+}
+
+.about-body {
+    padding: 64px 0;
+    background: linear-gradient(180deg, #191919 0%, #1d1d1d 32.455%);
+
+    .section-head--center {
+        margin-bottom: 40px;
+    }
+
+    .expert {
+        margin-top: 0;
+        margin-bottom: 64px;
+    }
+
+    .driver {
+        height: 1px;
+        margin: 64px 0;
+    }
+}
+
+.about-trust {
+    margin-bottom: 64px;
+
+    &__title {
+        margin: 0 0 8px;
+        text-align: center;
+        @include Bold();
+        font-size: 36px;
+        line-height: 44px;
+        color: #fff;
+
+        strong {
+            color: $gold-primary;
+            font-weight: inherit;
+        }
+    }
+
+    &__desc {
+        max-width: 794px;
+        margin: 0 auto 40px;
+        text-align: center;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+    }
+}
+
+.trust-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    min-height: 253px;
+    padding: 24px;
+    border: 1px solid $border-muted;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    &:hover {
+        border: 1px solid #FFDBA2;
+        background: linear-gradient(180deg, #33322C 0%, #554D37 100%);
+        box-shadow: 0 4px 10px 0 rgba(247, 212, 136, 0.10);
+        transform: translateY(-5    px);
+        &::before , &::after{
+            display: none;
+        }
+    }
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: #33322c;
+        border-radius: 16px;
+    }
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: url(../images/about-page/trust-card-bg.jpg) center / cover no-repeat;
+        opacity: 0.25;
+        border-radius: 16px;
+    }
+
+    >* {
+        position: relative;
+        z-index: 1;
+    }
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-radius: 16px;
+        background: rgba(0, 0, 0, 0.25);
+
+        img {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+        }
+    }
+
+    &__title {
+        margin: 0;
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 31px;
+        color: #fff;
+    }
+
+    &__desc {
+        margin: 0;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.7);
+    }
+}
+
+@include maxWidth(991px) {
+    .about-mvm {
+        padding-bottom: 64px;
+
+        &__title {
+            margin-bottom: 40px;
+        }
+
+        &__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .about-trust__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-hero__video {
+        height: 280px;
+        margin-top: 24px;
+    }
+}
+
+@include maxWidth(575px) {
+    .about-trust__grid {
+        grid-template-columns: 1fr;
+    }
+}

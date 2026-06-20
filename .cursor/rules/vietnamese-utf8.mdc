@@ -1,0 +1,37 @@
+---
+description: Giữ UTF-8 khi sửa HTML/text tiếng Việt — tránh hỏng encoding
+globs: **/*.{html,htm,js,json,md}
+alwaysApply: false
+---
+
+# UTF-8 / tiếng Việt
+
+## Bắt buộc
+
+- Mọi file `.html` phải có `<meta charset="utf-8">` — không đổi.
+- Chỉ sửa **nội dung text** hoặc **CSS/JS** theo yêu cầu; không đổi class, path ảnh, cấu trúc HTML trừ khi được yêu cầu.
+- Ghi file luôn **UTF-8** (không Latin-1, Windows-1252, UTF-16).
+
+## Cấm (gây hỏng chữ Việt)
+
+- Regex thay thế rộng trên `?`, `�`, hoặc toàn file.
+- Cặp thay thế ngắn/ mơ hồ: `Th?`, `M?c`, `c?a`, `??i`, `??nh`, v.v.
+- `StrReplace` trực tiếp lên chuỗi đã lỗi (`?` / mojibake) — byte không khớp sẽ làm tệ hơn.
+- Search-replace hàng loạt trên `index.html` khi chưa đọc byte thực tế của chuỗi lỗi.
+
+## Cách sửa text tiếng Việt an toàn
+
+1. **Copy từ file tham chiếu UTF-8 sạch:** `gioi-thieu.html`, `chi-tiet-san-pham.html`, `index.recovered.html`, `includes/site-nav.html`.
+2. **Script Node** cho thay đổi nhiều dòng — dùng `\uXXXX` trong chuỗi, không paste tiếng Việt trực tiếp vào lệnh shell PowerShell.
+3. **Một lệnh sửa encoding** sau khi hỏng: `node scripts/repair-index-utf8.js`
+4. Thay **cả block HTML** (ví dụ `<nav>`, footer links) thay vì từng ký tự.
+
+## Sau khi sửa index.html
+
+- Chạy `node scripts/repair-index-utf8.js` nếu có nghi ngờ encoding.
+- Kiểm tra: `Giỏ hàng (2)`, `Định danh từ A đến Z` — không còn `?` / `�` thay cho dấu.
+
+## Tham chiếu
+
+- Pipeline: `scripts/repair-index-utf8.js`
+- File sạch: `index.recovered.html`

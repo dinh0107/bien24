@@ -1,0 +1,292 @@
+.plate-tool-page {
+    background: linear-gradient(180deg, #191919 0%, $dark-bg 32.455%);
+    padding: 8px 0 30px;
+    .catalog__breadcrumb {
+        padding: 8px 0 24px;
+    }
+}
+
+.plate-tool-page__title {
+    margin: 0 0 20px;
+    @include Bold();
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+    color: $gold-primary;
+}
+
+.plate-tool-panel {
+    position: relative;
+    min-height: 640px;
+    margin-bottom: 32px;
+    padding: 39px 24px;
+    border: 1px solid #5a5a5a;
+    border-radius: 16px;
+    background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.2) 100%),
+        linear-gradient(117deg, rgba(97, 95, 101, 0.2) 0%, rgba(78, 76, 79, 0.2) 48.589%, rgba(71, 69, 70, 0.2) 100%);
+    backdrop-filter: blur(10.55px);
+    overflow: hidden;
+
+    &__bg {
+        position: absolute;
+        inset: -1px;
+        border-radius: 16px;
+        mix-blend-mode: plus-lighter;
+        pointer-events: none;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+    }
+
+    &__inner {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    &__label {
+        margin: 0;
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 28px;
+        text-align: center;
+        text-transform: capitalize;
+        color: $gold-primary;
+    }
+}
+
+.plate-tool-form {
+    &__input.input-group-bien {
+        min-height: 64px;
+        height: 64px;
+        padding: 8px 8px 8px 16px;
+        border-color: $gold-primary;
+        gap: 16px;
+
+        .form-control {
+            @include SemiBold();
+            font-size: 18px;
+            line-height: 26px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+    }
+
+    &__btn {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+}
+
+.plate-tool-result {
+    padding: 30px 28px;
+    border: 1px solid #5a5a5a;
+    border-radius: 12px;
+    background: #313031;
+    backdrop-filter: blur(10.55px);
+
+    &__title {
+        margin: 0 0 14px;
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 31px;
+        text-align: center;
+        color: #fff;
+    }
+
+    &__headline {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+        margin-bottom: 24px;
+
+        img {
+            width: 10px;
+            height: 10px;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin: 0;
+            @include SemiBold();
+            font-size: 24px;
+            line-height: 32px;
+            text-align: center;
+            text-transform: capitalize;
+            color: $gold-primary;
+            text-shadow: 0 0 49.6px rgba(212, 150, 70, 0.6);
+        }
+    }
+
+    &__block {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        + .plate-tool-result__block {
+            margin-top: 16px;
+        }
+    }
+
+    &__block-title {
+        margin: 0;
+        @include Bold();
+        font-size: 16px;
+        line-height: 26px;
+        color: #fff;
+    }
+
+    &__list {
+        margin: 0;
+        padding-left: 24px;
+        @include Regular();
+        font-size: 16px;
+        line-height: 1.6;
+        color: #fff;
+    }
+}
+
+.plate-tool-page .driver {
+    width: 100%;
+    max-width: 1320px;
+    margin-bottom: 32px;
+}
+
+.plate-tool-intro.catalog-seo {
+    padding-bottom: 64px;
+
+    .plate-tool-intro__sub {
+        margin: 16px 0 0;
+        @include SemiBold();
+        font-size: 20px;
+        line-height: 31px;
+        color: #fff;
+    }
+}
+
+.plate-tool-page--value {
+    .plate-tool-panel {
+        min-height: 514px;
+        margin-bottom: 0;
+        background:
+            linear-gradient(90deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.2) 100%),
+            linear-gradient(122deg, rgba(97, 95, 101, 0.2) 0%, rgba(78, 76, 79, 0.2) 48.589%, rgba(71, 69, 70, 0.2) 100%);
+    }
+}
+
+.plate-value-result {
+    padding: 30px 28px;
+    border: 1px solid #5a5a5a;
+    border-radius: 12px;
+    background: #313031;
+    backdrop-filter: blur(10.55px);
+
+    &__label {
+        margin: 0 0 8px;
+        @include SemiBold();
+        font-size: 18px;
+        line-height: normal;
+        text-align: center;
+        color: #fff;
+    }
+
+    &__price {
+        margin: 0 0 24px;
+        @include SemiBold();
+        font-size: 32px;
+        line-height: 40px;
+        text-align: center;
+        color: $gold-primary;
+        text-shadow: 0 0 49.6px rgba(212, 150, 70, 0.6);
+    }
+
+    &__callout {
+        position: relative;
+        margin-bottom: 24px;
+        padding: 16px 24px;
+        border: 1px solid rgba(232, 179, 73, 0.22);
+        border-left-width: 3px;
+        border-radius: 12px;
+        overflow: hidden;
+
+        &-bg {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 12px;
+            }
+        }
+
+        p {
+            position: relative;
+            z-index: 1;
+            margin: 0;
+            @include Regular();
+            font-size: 16px;
+            line-height: 24px;
+            color: #fff;
+
+            strong {
+                @include Bold();
+                color: $gold-primary;
+            }
+
+            .is-highlight {
+                @include Bold();
+                color: $gold;
+            }
+        }
+    }
+
+    &__link {
+        margin: 0;
+        @include Bold();
+        font-size: 18px;
+        line-height: 26px;
+        text-align: center;
+        color: #fff;
+
+        a {
+            color: $gold-primary;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+    }
+}
+
+@include maxWidth(767px) {
+    .plate-tool-panel {
+        min-height: auto;
+        padding: 24px 16px;
+    }
+
+    .plate-tool-form__input.input-group-bien {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: 64px;
+    }
+
+    .plate-tool-result__headline p {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .plate-value-result__price {
+        font-size: 26px;
+        line-height: 34px;
+    }
+}

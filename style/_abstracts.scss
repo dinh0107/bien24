@@ -1,0 +1,129 @@
+$green:#066042;
+$black : #121212;
+$gradient: linear-gradient(90deg, #285D2C 0%, #A4C939 100%), #066042;
+$red : #E34325;
+$green-blur: #589580;
+
+$gold: #f7d488;
+$gold-dark: #d49646;
+$gold-btn: linear-gradient(90deg, #fbe79f 0%, #ab7428 82.425%);
+$gold-text: linear-gradient(90deg, #dfae5c 0%, #c6ab7d 17.788%, #eaeaea 100%);
+$gold-heading: linear-gradient(90deg, #d49646 0%, #e0b580 36%, #d49646 75%, #d49646 100%);
+$dark-bg: #1d1d1d;
+$dark-card: #33322c;
+$dark-hero: #090903;
+$border-muted: #5a5a5a;
+$price-green: #63ffcf;
+$text-muted: rgba(255, 255, 255, 0.7);
+
+$container-max: 1350px;
+$container-pad: 15px;
+
+@font-face {
+    font-family: 'SVN-Gilroy-Bold';
+    font-display: swap;
+    src: url('../webfonts/SVN-Gilroy-Bold.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SVN-Gilroy-Medium';
+    font-display: swap;
+    src: url('../webfonts/SVN-Gilroy-Medium.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SVN-Gilroy-Regular';
+    font-display: swap;
+    src: url('../webfonts/SVN-Gilroy-Regular.otf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SVN-Gilroy-SemiBold';
+    font-display: swap;
+    src: url('../webfonts/SVN-Gilroy-SemiBold.otf') format('truetype');
+}
+
+
+
+
+
+@mixin Bold {
+    font-family: 'SVN-Gilroy-Bold' ;
+}
+
+@mixin SemiBold {
+    font-family: 'SVN-Gilroy-SemiBold' ;
+}
+
+@mixin Regular {
+    font-family: 'SVN-Gilroy-Regular' ;
+}
+
+@mixin Medium {
+    font-family: 'SVN-Gilroy-Medium' ;
+}
+
+@mixin maxWidth($width) {
+    @media (max-width: $width) {
+        @content;
+    }
+}
+
+
+
+@mixin line-clamp($value) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: $value;
+}
+
+@mixin gold-text {
+    background: $gold-text;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@mixin gold-heading {
+    background: $gold-heading;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@mixin btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 12px 30px;
+    border: 0;
+    border-radius: 12px;
+    background: $gold-btn;
+    box-shadow: 0 2px 5px rgba(232, 179, 73, 0.45);
+    color: #1a1208;
+    @include Bold();
+    font-size: 16px;
+    line-height: 24px;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+
+    &:hover,
+    &:focus-visible {
+        background: linear-gradient(90deg, #ffe9a8 0%, #c88a35 82.425%);
+        box-shadow: 0 6px 18px rgba(232, 179, 73, 0.55);
+        transform: translateY(-2px);
+        color: #1a1208 !important;
+    }
+
+    &:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 5px rgba(232, 179, 73, 0.45);
+        background: linear-gradient(90deg, #f5d88a 0%, #9a6828 82.425%);
+    }
+}
+
+

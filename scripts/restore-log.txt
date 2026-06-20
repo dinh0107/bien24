@@ -1,0 +1,80 @@
+OK figma images/icons/chevron-down.svg
+OK figma images/icons/search.svg
+OK figma images/icons/diamond.svg
+OK figma images/icons/commit-legal.svg
+OK figma images/icons/commit-price.svg
+OK figma images/icons/commit-secure.svg
+OK figma images/icons/pin.svg
+OK figma images/icons/phone.svg
+OK figma images/icons/email.svg
+OK figma images/icons/cart.svg
+OK figma images/home/search-bar-bg.png
+OK figma images/home/stats-bg.png
+OK figma images/home/stats-sep.svg
+OK figma images/home/hero-photo.jpg
+OK figma images/home/big-search-bg.png
+OK figma images/home/search-glow.png
+OK figma images/home/hero-bg-mask.svg
+OK figma images/expert/expert-bg.jpg
+FAIL figma images/menu/icon-plate.svg (HTTP 404)
+FAIL figma images/menu/icon-vip.svg (HTTP 404)
+FAIL figma images/menu/icon-map-1.svg (HTTP 404)
+FAIL figma images/menu/icon-map-2.svg (HTTP 404)
+FAIL figma images/menu/icon-map-3.svg (HTTP 404)
+FAIL figma images/menu/icon-map-4.svg (HTTP 404)
+OK figma images/footer/email.svg
+OK figma images/footer/phone.svg
+OK figma images/footer/social-zalo.svg
+FAIL figma images/process/arrow.svg (HTTP 404)
+OK figma images/order-success/check-ring.png
+OK figma images/order-success/check-circle.png
+OK figma images/order-success/check-mark.svg
+OK figma images/order-success/check-ring-ref.png
+OK figma images/order-success/notice-icon.png
+OK figma images/order-success/order-icon.png
+OK figma images/order-success/icon-customer.svg
+OK figma images/404-page/search-car.png
+OK figma images/404-page/hero-glow.png
+OK figma images/404-page/404-text.png
+OK figma images/catalog/search-glow-ellipse.png
+OK figma images/icons/search-lg.svg
+FAIL figma images/icons/cart-add.svg (HTTP 404)
+FAIL figma images/icons/calendar.svg (HTTP 404)
+OK figma images/icons/commit-fast.svg
+OK figma images/tools/tool-decode.jpg
+OK figma images/tools/tool-price.jpg
+OK figma images/tools/expert-photo.jpg
+OK figma images/press/vnexpress.png
+OK figma images/press/dantri.png
+OK figma images/press/thanhnien.png
+OK figma images/press/cafef.png
+OK figma images/news/news-1.jpg
+OK figma images/news/news-2.jpg
+OK figma images/catalog/icon-price-range.png
+FAIL figma images/expert-page/hero-bg.jpg (HTTP 404)
+OK copy images/404-page/news-1.png <= images/news/news-1.jpg
+OK copy images/404-page/news-2.png <= images/news/news-2.jpg
+OK copy images/404-page/figma-ref.png <= images/catalog/figma-ref-2616.png
+OK copy images/404-page/figma-ref-2.png <= images/catalog/figma-ref-2616.png
+OK copy images/anh-banner.jpg <= images/nen-ban-banner.jpg
+OK copy images/catalog/figma-ref-2613.png <= images/catalog/figma-ref-2616.png
+OK copy images/thuml-cong-cu.jpg <= images/tool.jpg
+OK copy images/thuml-cong-cu-2.jpg <= images/tool-2.jpg
+OK copy images/news/hero.jpg <= images/news/tin-lon.jpg
+OK copy images/news/post-1.jpg <= images/cam-nang.jpg
+OK copy images/news/post-2.jpg <= images/cam-nang-2.jpg
+OK copy images/news/side-thumb.jpg <= images/cam-nang-3.jpg
+OK copy images/news/article/author.jpg <= images/news/article/tac-gia.jpg
+OK copy images/news/article/comment.svg <= images/icons/mess.svg
+
+Still missing: 10
+  images/expert-page/hero-bg.jpg
+  images/icons/calendar.svg
+  images/icons/cart-add.svg
+  images/menu/icon-map-1.svg
+  images/menu/icon-map-2.svg
+  images/menu/icon-map-3.svg
+  images/menu/icon-map-4.svg
+  images/menu/icon-plate.svg
+  images/menu/icon-vip.svg
+  images/process/arrow.svg
