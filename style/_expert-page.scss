@@ -43,9 +43,6 @@ $gold-primary: #e4be74;
         img {
             display: block;
             width: 100%;
-            height: 582px;
-            object-fit: cover;
-            object-position: top center;
         }
     }
 
@@ -238,11 +235,7 @@ $gold-primary: #e4be74;
 
 @include maxWidth(991px) {
     .expert-hero {
-        &__photo img {
-            height: 420px;
-        }
-
-        &__stats {
+            &__stats {
             gap: 24px 32px;
         }
     }

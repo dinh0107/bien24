@@ -151,18 +151,6 @@
         <div class="site-header__overlay" data-nav-overlay aria-hidden="true"></div>
     </header>
 
-
-
-
-
-
-
-
-
-
-
-
-
     <main class="catalog">
         <div class="container">
             <nav class="catalog__breadcrumb" aria-label="Breadcrumb">
@@ -184,17 +172,25 @@
                             <input type="search" class="form-control" placeholder="Nhập biển số cần tìm..."
                                 aria-label="Nhập biển số cần tìm">
                             <button class="btn btn-gold btn-gold--search" type="submit">
-                                <img src="images/icons/search-icon.svg" alt="">Tìm kiếm
+                                <img src="images/icons/search-icon.svg" alt=""><span>Tìm kiếm</span>
                             </button>
                         </div>
                     </form>
                 </div>
             </div>
 
-            <div class="filter-bar">
-                <button class="filter-bar__btn filter-bar__btn--primary" type="button">
+            <div class="catalog-filters">
+                <button class="filter-bar__btn filter-bar__btn--primary catalog-filters__toggle" type="button"
+                    data-filter-bar-toggle aria-expanded="false" aria-controls="catalogFilters">
                     <img src="images/catalog/icon-filter.svg" alt="">Bộ lọc
                 </button>
+                <div class="catalog-filters__overlay" data-filter-bar-overlay aria-hidden="true"></div>
+                <div class="filter-bar catalog-filters__panel" id="catalogFilters">
+                    <button class="catalog-filters__close" type="button" data-filter-bar-close
+                        aria-label="Đóng bộ lọc">
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                    <p class="catalog-filters__heading">Bộ lọc</p>
                 <div class="dropdown filter-bar__dropdown">
                     <a class="filter-bar__btn dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                         data-bs-auto-close="outside" aria-expanded="false">
@@ -355,7 +351,7 @@
                 <div class="dropdown filter-bar__dropdown">
                     <a class="filter-bar__btn filter-bar__btn--sort dropdown-toggle" href="#" role="button"
                         data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">
-                        <img src="images/catalog/icon-sort.svg" alt="">Sắp xếp
+                        Sắp xếp<img src="images/catalog/icon-sort.svg" alt="">
                     </a>
                     <div class="dropdown-menu filter-dropdown">
                         <div class="filter-dropdown__panel filter-dropdown__panel--grid">
@@ -366,6 +362,7 @@
                             </ul>
                         </div>
                     </div>
+                </div>
                 </div>
             </div>
 
@@ -387,7 +384,7 @@
                             <span class="plate-card__badge">4 nút</span>
                             <span class="plate-card__vip"><img src="images/icons/vip-crown.png" alt="">VIP</span>
                         </div>
-                        <div class="plate-card__number"><span>30K-</span><span>888.88</span></div>
+                        <a href="/chi-tiet-san-pham.html" class="plate-card__number"><span>30K-</span><span>888.88</span></a>
                         <div class="plate-card__bottom">
                             <div>
                                 <h2 class="plate-card__name"><a href="chi-tiet-san-pham.html">Biển Ngũ Quý 8</a></h2>

@@ -840,9 +840,9 @@ a {
         opacity: 0.4;
         mix-blend-mode: plus-lighter;
         pointer-events: none;
-
+        text-align: right;
         img {
-            width: 100%;
+            width: 75%;
             height: 100%;
             object-fit: cover;
             object-position: left center;
@@ -1092,8 +1092,13 @@ a {
 
 // Process
 .process {
+    --process-arrow-h: 368px;
     padding: 64px 0;
     background: $dark-bg;
+
+    @include maxWidth(1199px) {
+        --process-arrow-h: 320px;
+    }
 
     &__divider {
         height: 1px;
@@ -1149,27 +1154,35 @@ a {
             overflow-x: auto;
             padding-bottom: 8px;
             -webkit-overflow-scrolling: touch;
+            scroll-snap-type: x proximity;
         }
     }
 
     &__step {
+        position: relative;
         display: flex;
         flex: 1 1 0;
-        align-items: center;
+        align-items: flex-start;
         gap: 12px;
         min-width: 0;
-        min-height: 368px;
+        min-height: var(--process-arrow-h);
 
         @include maxWidth(1199px) {
-            flex: 0 0 220px;
-            min-height: 320px;
+            flex: 0 0 min(280px, 78vw);
+            scroll-snap-align: start;
         }
 
         &-arrow {
             flex-shrink: 0;
             width: 40px;
-            height: 368px;
+            height: var(--process-arrow-h);
             position: relative;
+
+            svg {
+                display: block;
+                width: 40px;
+                height: 100%;
+            }
 
             img {
                 display: block;
@@ -1188,6 +1201,7 @@ a {
             flex-direction: column;
             gap: 20px;
             min-width: 0;
+            padding-top: 100px;
         }
 
         &-text {
@@ -1197,9 +1211,11 @@ a {
         }
 
         &-icon {
+            display: block;
             flex-shrink: 0;
             width: 40px;
             height: 40px;
+            object-fit: contain;
         }
 
         &-title {
@@ -1218,6 +1234,17 @@ a {
             font-size: 14px;
             line-height: 22px;
             color: #fff;
+        }
+
+        > svg {
+            position: absolute;
+            right: 0;
+            top: 0;
+            flex-shrink: 0;
+            display: block;
+            width: 12px;
+            height: var(--process-arrow-h);
+            pointer-events: none;
         }
     }
 }

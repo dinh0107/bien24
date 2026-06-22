@@ -83,6 +83,22 @@
     &__btn {
         flex-shrink: 0;
         white-space: nowrap;
+
+        &-text.is-short {
+            display: none;
+        }
+
+        &--compact-mobile {
+            @include maxWidth(991px) {
+                .plate-tool-form__btn-text.is-long {
+                    display: none;
+                }
+
+                .plate-tool-form__btn-text.is-short {
+                    display: inline;
+                }
+            }
+        }
     }
 }
 
